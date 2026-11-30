@@ -1,0 +1,2 @@
+# A navmesh world belongs to the isolate that made it; run test files one at a time.
+concurrency: 1
